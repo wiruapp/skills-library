@@ -3,6 +3,104 @@
   "name": "WIRU Skills Library",
   "skills": [
     {
+      "id": "android-auth-api-repo",
+      "name": "android-auth-api-repo",
+      "description": "Build secure authentication, token refresh, EncryptedSharedPreferences/Keystore/DataStore storage, Retrofit/Ktor clients, and offline-first repositories in Android Kotlin. Use for logins, API layers, or session sync.",
+      "group": "General",
+      "tags": [],
+      "version": "1.0.0",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "remotePath": "skills/android-auth-api-repo/SKILL.md"
+        }
+      ]
+    },
+    {
+      "id": "android-compose-architecture",
+      "name": "android-compose-architecture",
+      "description": "Implement Jetpack Compose screens, Unidirectional Data Flow (UDF), ViewModels, StateFlow, and lifecycle-aware collection in Kotlin. Use when building features, managing screen state, or fixing recomposition bugs.",
+      "group": "General",
+      "tags": [],
+      "version": "1.0.0",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "remotePath": "skills/android-compose-architecture/SKILL.md"
+        }
+      ]
+    },
+    {
+      "id": "android-perf-play-verify",
+      "name": "android-perf-play-verify",
+      "description": "Optimize Android Compose performance, R8/ProGuard shrinking, startup latency, APK/AAB size, and Play Store pre-launch verification. Use before releasing, profiling jank, or fixing build/lint errors.",
+      "group": "General",
+      "tags": [],
+      "version": "1.0.0",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "remotePath": "skills/android-perf-play-verify/SKILL.md"
+        }
+      ]
+    },
+    {
+      "id": "android-ui-forms-state",
+      "name": "android-ui-forms-state",
+      "description": "Build responsive Jetpack Compose UI, multi-field forms, input validation, loading skeletons, and navigation state in Android Kotlin. Use when creating lists, dialogs, bottom sheets, filters, or input flows.",
+      "group": "General",
+      "tags": [],
+      "version": "1.0.0",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "remotePath": "skills/android-ui-forms-state/SKILL.md"
+        }
+      ]
+    },
+    {
+      "id": "atomic-design-compose-audit",
+      "name": "atomic-design-compose-audit",
+      "description": "Audit existing Jetpack Compose screens for Atomic Design violations, misplaced state, hardcoded colors/strings, and duplicated layouts during refactors. Use on legacy screens or large UI PRs.",
+      "group": "Frontend",
+      "tags": [],
+      "version": "1.0.0",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "remotePath": "skills/atomic-design-compose-audit/SKILL.md"
+        }
+      ]
+    },
+    {
+      "id": "atomic-design-compose-layers",
+      "name": "atomic-design-compose-layers",
+      "description": "Enforce Atomic Design component boundaries (atoms, molecules, organisms, templates, screens) in Jetpack Compose so UI stays composable, previewable, and free of ViewModel/repo coupling. Use when creating or refactoring UI packages.",
+      "group": "Frontend",
+      "tags": [],
+      "version": "1.0.0",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "remotePath": "skills/atomic-design-compose-layers/SKILL.md"
+        }
+      ]
+    },
+    {
+      "id": "atomic-design-compose-slots",
+      "name": "atomic-design-compose-slots",
+      "description": "Design clean Jetpack Compose APIs using slot lambdas, sealed variant params, and state hoisting instead of boolean flag bloat or deep callback drilling. Use when refactoring complex reusable composables.",
+      "group": "Frontend",
+      "tags": [],
+      "version": "1.0.0",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "remotePath": "skills/atomic-design-compose-slots/SKILL.md"
+        }
+      ]
+    },
+    {
       "id": "atomic-design-layers",
       "name": "atomic-design-layers",
       "description": "Enforce Atomic Design component boundaries (atoms, molecules, organisms, templates, pages) in Next.js/React so UI remains composable, predictable, and free of prop/fetch bloat. Use when creating new components, refactoring UI folders, or reviewing component PRs.",
@@ -45,6 +143,20 @@
       ]
     },
     {
+      "id": "build-android-aab-release",
+      "name": "build-android-aab-release",
+      "description": "Harden Android release builds, AAB/APK signing, versionCode/versionName bumping, R8 mapping retention, and Google Play Console release checklists. Use before cutting a release or troubleshooting signing/build failures.",
+      "group": "DevOps",
+      "tags": [],
+      "version": "1.0.0",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "remotePath": "skills/build-android-aab-release/SKILL.md"
+        }
+      ]
+    },
+    {
       "id": "build-packaging-release",
       "name": "build-packaging-release",
       "description": "Harden production builds, code signing, artifact verification, environment separation, and release checklists for web bundles, mobile binaries (AAB/APK), and extensions (VSIX). Use before cutting a release or fixing build failures.",
@@ -55,6 +167,20 @@
         {
           "path": "SKILL.md",
           "remotePath": "skills/build-packaging-release/SKILL.md"
+        }
+      ]
+    },
+    {
+      "id": "cicd-android-pipeline-gates",
+      "name": "cicd-android-pipeline-gates",
+      "description": "Design and harden Android CI/CD pipelines (GitLab CI, GitHub Actions) with Gradle caching, secret scanning, lint/detekt/tests, signed AAB builds, and gated Play uploads. Use when editing CI configs or fixing flaky builds.",
+      "group": "DevOps",
+      "tags": [],
+      "version": "1.0.0",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "remotePath": "skills/cicd-android-pipeline-gates/SKILL.md"
         }
       ]
     },
@@ -73,6 +199,62 @@
       ]
     },
     {
+      "id": "compose-styling-layout-responsive",
+      "name": "compose-styling-layout-responsive",
+      "description": "Build adaptive Jetpack Compose layouts using WindowSizeClass, Row/Column/Box/LazyGrid, weights, and WindowInsets without clipping or overflow on phones, foldables, and tablets. Use for responsive screens, cards, and sheets.",
+      "group": "General",
+      "tags": [],
+      "version": "1.0.0",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "remotePath": "skills/compose-styling-layout-responsive/SKILL.md"
+        }
+      ]
+    },
+    {
+      "id": "compose-styling-modifiers-hygiene",
+      "name": "compose-styling-modifiers-hygiene",
+      "description": "Enforce Jetpack Compose Modifier ordering, parameter conventions, default values, and clean reusable styling wrappers. Use when authoring custom composables or reviewing Compose UI PRs.",
+      "group": "General",
+      "tags": [],
+      "version": "1.0.0",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "remotePath": "skills/compose-styling-modifiers-hygiene/SKILL.md"
+        }
+      ]
+    },
+    {
+      "id": "compose-styling-motion-a11y",
+      "name": "compose-styling-motion-a11y",
+      "description": "Craft purposeful Jetpack Compose animations, haptic/ripple feedback, content descriptions, TalkBack semantics, and touch targets. Use for transitions, dialogs, drawers, buttons, and interactive lists.",
+      "group": "General",
+      "tags": [],
+      "version": "1.0.0",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "remotePath": "skills/compose-styling-motion-a11y/SKILL.md"
+        }
+      ]
+    },
+    {
+      "id": "compose-styling-tokens-theming",
+      "name": "compose-styling-tokens-theming",
+      "description": "Structure Material 3 design tokens, ColorScheme, Typography, Shapes, spacing scales, and light/dark/dynamic theming in Jetpack Compose. Use when setting up app themes or unifying brand visuals.",
+      "group": "General",
+      "tags": [],
+      "version": "1.0.0",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "remotePath": "skills/compose-styling-tokens-theming/SKILL.md"
+        }
+      ]
+    },
+    {
       "id": "conventional-commits",
       "name": "Conventional Commits",
       "description": "Standardized git commit message format for clean changelogs and semantic versioning.",
@@ -86,6 +268,20 @@
         {
           "path": "SKILL.md",
           "remotePath": "skills/conventional-commits/SKILL.md"
+        }
+      ]
+    },
+    {
+      "id": "devsecops-gradle-supply-chain",
+      "name": "devsecops-gradle-supply-chain",
+      "description": "Review Gradle dependencies, Version Catalogs (libs.versions.toml), lockfiles, CVE/SCA triage, and SDK/plugin trust in Android Kotlin projects. Use before adding libraries or upgrading AGP/Kotlin/Compose.",
+      "group": "DevOps",
+      "tags": [],
+      "version": "1.0.0",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "remotePath": "skills/devsecops-gradle-supply-chain/SKILL.md"
         }
       ]
     },
@@ -119,6 +315,62 @@
         {
           "path": "SKILL.md",
           "remotePath": "skills/kmp-clean-architecture/SKILL.md"
+        }
+      ]
+    },
+    {
+      "id": "kotlin-error-handling",
+      "name": "kotlin-error-handling",
+      "description": "Standardize error classification, sealed result types, CoroutineExceptionHandler, CancellationException propagation, and safe logging in Android Kotlin. Use when catching exceptions, wrapping API/DB calls, or building fallback states.",
+      "group": "General",
+      "tags": [],
+      "version": "1.0.0",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "remotePath": "skills/kotlin-error-handling/SKILL.md"
+        }
+      ]
+    },
+    {
+      "id": "kotlin-imports-modules-hygiene",
+      "name": "kotlin-imports-modules-hygiene",
+      "description": "Enforce clean import hygiene, package/module boundaries, dependency direction, and dead-code removal in Android Kotlin projects. Use when organizing packages, splitting Gradle modules, or reviewing diffs.",
+      "group": "General",
+      "tags": [],
+      "version": "1.0.0",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "remotePath": "skills/kotlin-imports-modules-hygiene/SKILL.md"
+        }
+      ]
+    },
+    {
+      "id": "kotlin-types-null-safety",
+      "name": "kotlin-types-null-safety",
+      "description": "Eliminate !! force-unwraps, handle nullability explicitly, model states with sealed interfaces, and use value classes and strict DTO parsing in Android Kotlin. Use when typing API payloads, navigation args, or generics.",
+      "group": "General",
+      "tags": [],
+      "version": "1.0.0",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "remotePath": "skills/kotlin-types-null-safety/SKILL.md"
+        }
+      ]
+    },
+    {
+      "id": "kotlin-val-immutability",
+      "name": "kotlin-val-immutability",
+      "description": "Enforce val-first declarations, immutable data classes/collections, narrow scoping, const val, and safe BuildConfig usage in Android Kotlin. Use during feature coding, refactoring, or PR reviews.",
+      "group": "General",
+      "tags": [],
+      "version": "1.0.0",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "remotePath": "skills/kotlin-val-immutability/SKILL.md"
         }
       ]
     },
@@ -255,7 +507,7 @@
     {
       "id": "planning-architecture-adr",
       "name": "planning-architecture-adr",
-      "description": "Design system boundaries, data models, API contracts, and ADR trade-offs before implementation. Use when choosing rendering strategies, state/token sync, storage schemas, or cross-platform shared modules.",
+      "description": "Design Android module boundaries, data models, repository contracts, and ADR trade-offs before implementation. Use when choosing Compose/MVI/MVVM, Room/DataStore sync, offline-first caching, or KMP shared modules.",
       "group": "Planning",
       "tags": [],
       "version": "1.0.0",
@@ -269,7 +521,7 @@
     {
       "id": "planning-scope-prd",
       "name": "planning-scope-prd",
-      "description": "Turn a raw feature or project request into a tight PRD, acceptance criteria, non-goals, and edge cases before coding. Use during early planning, scope checks, or client/stakeholder requirement alignment.",
+      "description": "Turn a raw Android feature or app request into a tight PRD, acceptance criteria, non-goals, and edge cases before coding. Use during early planning, scope checks, or Play Store release alignment.",
       "group": "Planning",
       "tags": [],
       "version": "1.0.0",
@@ -283,7 +535,7 @@
     {
       "id": "planning-task-breakdown",
       "name": "planning-task-breakdown",
-      "description": "Break an approved PRD or architecture plan into sequenced, verifiable engineering tasks with dependencies, estimates, and test gates. Use right before starting sprints, branches, or autonomous coding runs.",
+      "description": "Break an approved PRD or Android architecture plan into sequenced, verifiable engineering tasks with dependencies, estimates, and test gates. Use right before starting sprints, branches, or autonomous coding runs.",
       "group": "Planning",
       "tags": [],
       "version": "1.0.0",
@@ -297,7 +549,7 @@
     {
       "id": "sdui-caching-experiment-perf",
       "name": "sdui-caching-experiment-perf",
-      "description": "Optimize SDUI payload size, caching/revalidation, feature flags, A/B targeting, and analytics attribution. Use when tuning page load latency, rolling out server-driven layouts, or debugging stale UI responses.",
+      "description": "Optimize Android SDUI payload size, local caching (Room/DataStore/ETag), A/B targeting, and analytics attribution. Use when tuning screen load latency, offline fallback, or remote layout rollouts.",
       "group": "SDUI",
       "tags": [],
       "version": "1.0.0",
@@ -305,6 +557,20 @@
         {
           "path": "SKILL.md",
           "remotePath": "skills/sdui-caching-experiment-perf/SKILL.md"
+        }
+      ]
+    },
+    {
+      "id": "sdui-compose-renderer-actions",
+      "name": "sdui-compose-renderer-actions",
+      "description": "Implement resilient Jetpack Compose SDUI renderers, declarative action dispatchers, widget error isolation, and stable LazyColumn keys. Use when building component mappers or deep-link/action handlers.",
+      "group": "SDUI",
+      "tags": [],
+      "version": "1.0.0",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "remotePath": "skills/sdui-compose-renderer-actions/SKILL.md"
         }
       ]
     },
@@ -325,7 +591,7 @@
     {
       "id": "sdui-schema-contract",
       "name": "sdui-schema-contract",
-      "description": "Design versioned SDUI JSON schemas, discriminated component registries, fallback nodes, and strict runtime validation. Use when defining backend-to-client UI payloads, adding new widget types, or planning backward-compatible schema changes.",
+      "description": "Design versioned SDUI JSON schemas, sealed Kotlin component models, fallback nodes, and strict runtime parsing. Use when defining backend-to-Android UI payloads or planning backward-compatible widget changes.",
       "group": "SDUI",
       "tags": [],
       "version": "1.0.0",
@@ -333,6 +599,20 @@
         {
           "path": "SKILL.md",
           "remotePath": "skills/sdui-schema-contract/SKILL.md"
+        }
+      ]
+    },
+    {
+      "id": "sec-android-secrets-auth",
+      "name": "sec-android-secrets-auth",
+      "description": "Audit and harden Android app security: exported components, Intent/deep-link validation, WebView safety, network security config, Keystore storage, and secret hygiene. Use during security reviews or before Play releases.",
+      "group": "Security",
+      "tags": [],
+      "version": "1.0.0",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "remotePath": "skills/sec-android-secrets-auth/SKILL.md"
         }
       ]
     },

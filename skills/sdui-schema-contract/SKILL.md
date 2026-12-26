@@ -1,23 +1,22 @@
 ---
 name: sdui-schema-contract
-description: Design versioned SDUI JSON schemas, discriminated component registries, fallback nodes, and strict runtime validation. Use when defining backend-to-client UI payloads, adding new widget types, or planning backward-compatible schema changes.
+description: Design versioned SDUI JSON schemas, sealed Kotlin component models, fallback nodes, and strict runtime parsing. Use when defining backend-to-Android UI payloads or planning backward-compatible widget changes.
 ---
 
-# SDUI: Schema, Versioning & Registry
+# SDUI: Schema, Versioning & Registry (Android Kotlin)
 
 ## Workflow
-1. Model every SDUI node as a discriminated union with required metadata: `id` (stable key), `type`, `schemaVersion`, `props`, and optional `actions`, `tracking`, and `children`.
-2. Maintain a single source of truth for the contract (e.g., Zod/JSON Schema/Protobuf/OpenAPI) shared between backend generator and client renderer.
-3. Enforce backward compatibility across app versions: add optional fields freely, never repurpose or remove active fields without a deprecation window and version gating (`minAppVersion` / capability flags).
-4. Define explicit fallback behavior for unknown `type` or invalid `props` (skip node, render safe placeholder, or log warning without crashing the screen).
+1. Model every SDUI node as a Kotlin `@Serializable` sealed interface/class with required metadata: `id` (stable key), `type`, `schemaVersion`, `props`, and optional `actions`, `tracking`, and `children`.
+2. Configure `kotlinx.serialization` with `ignoreUnknownKeys = true` and explicit unknown-type fallback deserialization so older app versions never crash on new backend widgets.
+3. Enforce backward compatibility across app versions: add optional fields freely, gate new widget types with `minAppVersion` / capability headers sent by the client.
+4. Keep server payloads declarative (semantic tokens, variant names, spacing enums), not raw layout hacks or executable code.
 
 ## Rules
-- Keep server payloads declarative and layout-intent focused (tokens, variant names, semantic spacing), not raw arbitrary CSS/HTML injection.
-- Never allow untrusted dynamic code evaluation (`eval`, raw inline scripts) inside SDUI payloads.
+- Never crash the whole screen on an unrecognized `type` or missing optional field; degrade gracefully and log telemetry.
 - Match the user's language in the final response unless asked otherwise.
 
 ## Output Template
-- **Node & Action Schema**
+- **Node & Action Schema (Kotlin)**
 - **Versioning / Capability Rules**
 - **Unknown-Node Fallback Policy**
-- **Example Payload**
+- **Example JSON Payload**
