@@ -1,0 +1,48 @@
+{
+  "version": 1,
+  "name": "WIRU Skills Library",
+  "skills": [
+    {
+      "id": "nextjs-app-router",
+      "name": "Next.js App Router",
+      "description": "Best practices for Next.js App Router, Server Components, and Server Actions.",
+      "group": "Frontend",
+      "tags": ["nextjs", "react", "typescript"],
+      "version": "1.0.0",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "remotePath": "skills/nextjs-app-router/SKILL.md"
+        }
+      ]
+    },
+    {
+      "id": "kmp-clean-architecture",
+      "name": "KMP Clean Architecture",
+      "description": "Guidelines for Kotlin Multiplatform shared modules, ViewModels, and repository patterns.",
+      "group": "Mobile",
+      "tags": ["kotlin", "kmp", "android", "ios"],
+      "version": "1.0.0",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "remotePath": "skills/kmp-clean-architecture/SKILL.md"
+        }
+      ]
+    },
+    {
+      "id": "conventional-commits",
+      "name": "Conventional Commits",
+      "description": "Standardized git commit message format for clean changelogs and semantic versioning.",
+      "group": "General",
+      "tags": ["git", "workflow"],
+      "version": "1.0.0",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "remotePath": "skills/conventional-commits/SKILL.md"
+        }
+      ]
+    }
+  ]
+}
