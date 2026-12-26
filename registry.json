@@ -3,16 +3,103 @@
   "name": "WIRU Skills Library",
   "skills": [
     {
-      "id": "nextjs-app-router",
-      "name": "Next.js App Router",
-      "description": "Best practices for Next.js App Router, Server Components, and Server Actions.",
+      "id": "atomic-design-layers",
+      "name": "atomic-design-layers",
+      "description": "Enforce Atomic Design component boundaries (atoms, molecules, organisms, templates, pages) in Next.js/React so UI remains composable, predictable, and free of prop/fetch bloat. Use when creating new components, refactoring UI folders, or reviewing component PRs.",
       "group": "Frontend",
-      "tags": ["nextjs", "react", "typescript"],
+      "tags": [],
       "version": "1.0.0",
       "files": [
         {
           "path": "SKILL.md",
-          "remotePath": "skills/nextjs-app-router/SKILL.md"
+          "remotePath": "skills/atomic-design-layers/SKILL.md"
+        }
+      ]
+    },
+    {
+      "id": "atomic-design-props-slots",
+      "name": "atomic-design-props-slots",
+      "description": "Design clean component APIs, compound/slot compositions, discriminated variant props, and controlled/uncontrolled patterns across Atomic Design layers. Use when APIs get bloated with boolean flags or deep prop drilling.",
+      "group": "Frontend",
+      "tags": [],
+      "version": "1.0.0",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "remotePath": "skills/atomic-design-props-slots/SKILL.md"
+        }
+      ]
+    },
+    {
+      "id": "atomic-design-tokens-state-audit",
+      "name": "atomic-design-tokens-state-audit",
+      "description": "Audit existing UI components for Atomic Design violations, misplaced state, duplicate styling, and circular dependencies during refactors. Use on legacy screens, multi-author PRs, or design-system migrations.",
+      "group": "Frontend",
+      "tags": [],
+      "version": "1.0.0",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "remotePath": "skills/atomic-design-tokens-state-audit/SKILL.md"
+        }
+      ]
+    },
+    {
+      "id": "build-packaging-release",
+      "name": "build-packaging-release",
+      "description": "Harden production builds, code signing, artifact verification, environment separation, and release checklists for web bundles, mobile binaries (AAB/APK), and extensions (VSIX). Use before cutting a release or fixing build failures.",
+      "group": "DevOps",
+      "tags": [],
+      "version": "1.0.0",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "remotePath": "skills/build-packaging-release/SKILL.md"
+        }
+      ]
+    },
+    {
+      "id": "cicd-pipeline-gates",
+      "name": "cicd-pipeline-gates",
+      "description": "Design and harden CI/CD pipelines (e.g., GitLab CI, GitHub Actions) with caching, least-privilege OIDC/tokens, SAST/secret scanning, artifact retention, and gated deployments. Use when editing pipelines or debugging slow/flaky jobs.",
+      "group": "DevOps",
+      "tags": [],
+      "version": "1.0.0",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "remotePath": "skills/cicd-pipeline-gates/SKILL.md"
+        }
+      ]
+    },
+    {
+      "id": "conventional-commits",
+      "name": "Conventional Commits",
+      "description": "Standardized git commit message format for clean changelogs and semantic versioning.",
+      "group": "General",
+      "tags": [
+        "git",
+        "workflow"
+      ],
+      "version": "1.0.0",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "remotePath": "skills/conventional-commits/SKILL.md"
+        }
+      ]
+    },
+    {
+      "id": "devsecops-supply-chain-deps",
+      "name": "devsecops-supply-chain-deps",
+      "description": "Review dependency additions, lockfile integrity, CVE/SCA triage, transitive risk, and registry/packaging trust across npm, Gradle, and extensions. Use before adding packages, upgrading SDKs, or responding to advisories.",
+      "group": "DevOps",
+      "tags": [],
+      "version": "1.0.0",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "remotePath": "skills/devsecops-supply-chain-deps/SKILL.md"
         }
       ]
     },
@@ -21,7 +108,12 @@
       "name": "KMP Clean Architecture",
       "description": "Guidelines for Kotlin Multiplatform shared modules, ViewModels, and repository patterns.",
       "group": "Mobile",
-      "tags": ["kotlin", "kmp", "android", "ios"],
+      "tags": [
+        "kotlin",
+        "kmp",
+        "android",
+        "ios"
+      ],
       "version": "1.0.0",
       "files": [
         {
@@ -31,16 +123,286 @@
       ]
     },
     {
-      "id": "conventional-commits",
-      "name": "Conventional Commits",
-      "description": "Standardized git commit message format for clean changelogs and semantic versioning.",
-      "group": "General",
-      "tags": ["git", "workflow"],
+      "id": "nextjs-app-router",
+      "name": "Next.js App Router",
+      "description": "Best practices for Next.js App Router, Server Components, and Server Actions.",
+      "group": "Frontend",
+      "tags": [
+        "nextjs",
+        "react",
+        "typescript"
+      ],
       "version": "1.0.0",
       "files": [
         {
           "path": "SKILL.md",
-          "remotePath": "skills/conventional-commits/SKILL.md"
+          "remotePath": "skills/nextjs-app-router/SKILL.md"
+        }
+      ]
+    },
+    {
+      "id": "nextjs-app-router-architecture",
+      "name": "nextjs-app-router-architecture",
+      "description": "Implement Next.js App Router pages, layouts, Server Components (RSC), Client Components, and data fetching/caching. Use when building new routes, migrating from CSR to SSR, or debugging hydration and caching behavior.",
+      "group": "Frontend",
+      "tags": [],
+      "version": "1.0.0",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "remotePath": "skills/nextjs-app-router-architecture/SKILL.md"
+        }
+      ]
+    },
+    {
+      "id": "nextjs-auth-api-actions",
+      "name": "nextjs-auth-api-actions",
+      "description": "Build secure authentication, cookie/token synchronization, middleware/route guards, Route Handlers, and Server Actions in Next.js. Use when handling logins, SSR sessions, mutations, or external backend API calls.",
+      "group": "Frontend",
+      "tags": [],
+      "version": "1.0.0",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "remotePath": "skills/nextjs-auth-api-actions/SKILL.md"
+        }
+      ]
+    },
+    {
+      "id": "nextjs-error-handling",
+      "name": "nextjs-error-handling",
+      "description": "Standardize error classification, typed result objects, React Error Boundaries, Server Action errors, and safe logging in Next.js/TypeScript. Use when catching exceptions, handling API/network failures, or writing user-facing fallback states.",
+      "group": "Frontend",
+      "tags": [],
+      "version": "1.0.0",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "remotePath": "skills/nextjs-error-handling/SKILL.md"
+        }
+      ]
+    },
+    {
+      "id": "nextjs-imports-boundaries-hygiene",
+      "name": "nextjs-imports-boundaries-hygiene",
+      "description": "Enforce clean import ordering, path aliases, server/client boundary imports, circular-dependency avoidance, and dead-code cleanup in Next.js. Use when organizing modules, refactoring folders, or reviewing diffs.",
+      "group": "Frontend",
+      "tags": [],
+      "version": "1.0.0",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "remotePath": "skills/nextjs-imports-boundaries-hygiene/SKILL.md"
+        }
+      ]
+    },
+    {
+      "id": "nextjs-seo-perf-verify",
+      "name": "nextjs-seo-perf-verify",
+      "description": "Configure Next.js Metadata API, sitemap/robots, Open Graph, image/font optimization, bundle hygiene, and pre-deploy verification. Use before launching pages, improving SEO, or fixing slow loads and build errors.",
+      "group": "Frontend",
+      "tags": [],
+      "version": "1.0.0",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "remotePath": "skills/nextjs-seo-perf-verify/SKILL.md"
+        }
+      ]
+    },
+    {
+      "id": "nextjs-types-null-guards",
+      "name": "nextjs-types-null-guards",
+      "description": "Eliminate any/non-null assertions, handle null/undefined explicitly, and use discriminated unions and runtime parsers at external boundaries in Next.js. Use when typing API payloads, URL search params, forms, or generics.",
+      "group": "Frontend",
+      "tags": [],
+      "version": "1.0.0",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "remotePath": "skills/nextjs-types-null-guards/SKILL.md"
+        }
+      ]
+    },
+    {
+      "id": "nextjs-ui-forms-state",
+      "name": "nextjs-ui-forms-state",
+      "description": "Build responsive, accessible UI components, multi-field forms, loading skeletons, and URL/client state in Next.js. Use when creating dashboards, tables, modals, filters, or interactive flows.",
+      "group": "Frontend",
+      "tags": [],
+      "version": "1.0.0",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "remotePath": "skills/nextjs-ui-forms-state/SKILL.md"
+        }
+      ]
+    },
+    {
+      "id": "nextjs-variables-const-immutability",
+      "name": "nextjs-variables-const-immutability",
+      "description": "Enforce const-first declarations, immutability, narrow scoping, explicit naming, and safe env variable usage in Next.js/TypeScript. Use during code authoring, refactoring, or PR reviews.",
+      "group": "Frontend",
+      "tags": [],
+      "version": "1.0.0",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "remotePath": "skills/nextjs-variables-const-immutability/SKILL.md"
+        }
+      ]
+    },
+    {
+      "id": "planning-architecture-adr",
+      "name": "planning-architecture-adr",
+      "description": "Design system boundaries, data models, API contracts, and ADR trade-offs before implementation. Use when choosing rendering strategies, state/token sync, storage schemas, or cross-platform shared modules.",
+      "group": "Planning",
+      "tags": [],
+      "version": "1.0.0",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "remotePath": "skills/planning-architecture-adr/SKILL.md"
+        }
+      ]
+    },
+    {
+      "id": "planning-scope-prd",
+      "name": "planning-scope-prd",
+      "description": "Turn a raw feature or project request into a tight PRD, acceptance criteria, non-goals, and edge cases before coding. Use during early planning, scope checks, or client/stakeholder requirement alignment.",
+      "group": "Planning",
+      "tags": [],
+      "version": "1.0.0",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "remotePath": "skills/planning-scope-prd/SKILL.md"
+        }
+      ]
+    },
+    {
+      "id": "planning-task-breakdown",
+      "name": "planning-task-breakdown",
+      "description": "Break an approved PRD or architecture plan into sequenced, verifiable engineering tasks with dependencies, estimates, and test gates. Use right before starting sprints, branches, or autonomous coding runs.",
+      "group": "Planning",
+      "tags": [],
+      "version": "1.0.0",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "remotePath": "skills/planning-task-breakdown/SKILL.md"
+        }
+      ]
+    },
+    {
+      "id": "sdui-caching-experiment-perf",
+      "name": "sdui-caching-experiment-perf",
+      "description": "Optimize SDUI payload size, caching/revalidation, feature flags, A/B targeting, and analytics attribution. Use when tuning page load latency, rolling out server-driven layouts, or debugging stale UI responses.",
+      "group": "SDUI",
+      "tags": [],
+      "version": "1.0.0",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "remotePath": "skills/sdui-caching-experiment-perf/SKILL.md"
+        }
+      ]
+    },
+    {
+      "id": "sdui-renderer-actions",
+      "name": "sdui-renderer-actions",
+      "description": "Implement resilient SDUI renderers, declarative action dispatchers, error boundaries per widget, and SSR/hydration safety in web or mobile clients. Use when building component mappers, navigation/mutation actions, or handling malformed payloads.",
+      "group": "SDUI",
+      "tags": [],
+      "version": "1.0.0",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "remotePath": "skills/sdui-renderer-actions/SKILL.md"
+        }
+      ]
+    },
+    {
+      "id": "sdui-schema-contract",
+      "name": "sdui-schema-contract",
+      "description": "Design versioned SDUI JSON schemas, discriminated component registries, fallback nodes, and strict runtime validation. Use when defining backend-to-client UI payloads, adding new widget types, or planning backward-compatible schema changes.",
+      "group": "SDUI",
+      "tags": [],
+      "version": "1.0.0",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "remotePath": "skills/sdui-schema-contract/SKILL.md"
+        }
+      ]
+    },
+    {
+      "id": "sec-appsec-secrets-auth",
+      "name": "sec-appsec-secrets-auth",
+      "description": "Audit and harden authentication, authorization, CSRF/XSS/SSRF vectors, secret handling, and .env boundaries in web and mobile apps. Use when adding endpoints, auth flows, webhooks, or security reviews.",
+      "group": "Security",
+      "tags": [],
+      "version": "1.0.0",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "remotePath": "skills/sec-appsec-secrets-auth/SKILL.md"
+        }
+      ]
+    },
+    {
+      "id": "web-styling-layout-responsive",
+      "name": "web-styling-layout-responsive",
+      "description": "Build resilient responsive layouts using CSS Grid, Flexbox, container queries, logical properties, and intrinsic sizing without horizontal overflow or layout shift. Use for page shells, cards, tables, and mobile viewports.",
+      "group": "Frontend",
+      "tags": [],
+      "version": "1.0.0",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "remotePath": "skills/web-styling-layout-responsive/SKILL.md"
+        }
+      ]
+    },
+    {
+      "id": "web-styling-motion-a11y",
+      "name": "web-styling-motion-a11y",
+      "description": "Craft subtle CSS transitions, focus indicators, hit targets, and reduced-motion fallbacks for accessible web interfaces. Use for menus, modals, drawers, buttons, and interactive feedback.",
+      "group": "Frontend",
+      "tags": [],
+      "version": "1.0.0",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "remotePath": "skills/web-styling-motion-a11y/SKILL.md"
+        }
+      ]
+    },
+    {
+      "id": "web-styling-tailwind-css-hygiene",
+      "name": "web-styling-tailwind-css-hygiene",
+      "description": "Maintain clean Tailwind/CSS cascade layers, component variants, class composition, and zero specificity wars in web codebases. Use when authoring utility classes, refactoring messy class strings, or reviewing style PRs.",
+      "group": "Frontend",
+      "tags": [],
+      "version": "1.0.0",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "remotePath": "skills/web-styling-tailwind-css-hygiene/SKILL.md"
+        }
+      ]
+    },
+    {
+      "id": "web-styling-tokens-theming",
+      "name": "web-styling-tokens-theming",
+      "description": "Structure design tokens, CSS custom properties, semantic color roles, dark/light themes, and typography scales for web apps. Use when setting up Tailwind/CSS themes, avoiding hydration theme flicker, or unifying brand styling.",
+      "group": "Frontend",
+      "tags": [],
+      "version": "1.0.0",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "remotePath": "skills/web-styling-tokens-theming/SKILL.md"
         }
       ]
     }
